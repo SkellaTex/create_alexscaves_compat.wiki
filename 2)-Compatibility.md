@@ -18,6 +18,7 @@
 - added bulk dying recipes for Radon Lamps, Rock Candy, Gelatin, Sweetish Fish and Gummy Rings
 - Raw Polar Bear Meat now provides additional saturation with Primordial Armor
 - added filling recipe for converting Large Peppermint into Frostmint with Potions of Freezing
+- added filling recipe for converting Golden Apples into Darkened Apples with Potions of Blindness
 
 ### Create: New Age
 - Hazmat Armor now protects against reactor "radiation" (leather no longer works)
@@ -31,7 +32,7 @@
 - raw meat (including sushi) now provides additional saturation with Primordial Armor
 - made a few blocks and items affected by magnets
 - reduced Rainbounce Boots bounce effect on Safety Nets
-- added cooking recipes for Primordial Soup and Seething Stew
+- added cooking recipes for Primordial Soup, Seething Stew and Vesper Stew
 - Primal Magma now counts as a heat source for the Cooking Pot
 
 ### Oreganized
