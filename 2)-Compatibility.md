@@ -14,6 +14,9 @@
 - added rolling recipe for turning Scrap Metal into Metal Rebar
 - disabled Electrum Ingot recipe if Oreganized is loaded
 
+### Create: Galvanized
+- all galvanized iron & steel equipment is now affected by magnets and can be used with the galena gaunlet
+
 ### Create: Garnished
 - added bulk dying recipes for Radon Lamps, Rock Candy, Gelatin, Sweetish Fish and Gummy Rings
 - Raw Polar Bear Meat now provides additional saturation with Primordial Armor
