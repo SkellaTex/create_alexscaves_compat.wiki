@@ -15,6 +15,8 @@ Cave-specific additions between Create and Alex's Caves, not including Create ad
 - adds haunting recipe for turning Raw Scarlet Neodymium into Raw Azure Neodymium
 - adds splashing recipe for turning Ferrouslimeballs into Slimeballs and Iron Nuggets
 - adds recipe for crushinng scrap metal blocks into Crushed Raw Iron
+- adds sequenced assembly recipe for making Notor Gizmos by deploying Raw Scarlet Neodymium, Raw Azure Neodymium and a Glass Pane on an Iron Sheet
+- adds sequenced assembly recipe for making Telecores by deploying an Azure Neodymium Ingot and Energized Galena on a Scarlet Neodymium Ingot, then processing it in a press
 
 ### Primordial Caves
 - adds recipe for crushing all limestone blocks into Bone Meal (3 * 80%), Coal (40%) and a rare chance at a Nautilus Shell (2%)
@@ -38,6 +40,9 @@ Cave-specific additions between Create and Alex's Caves, not including Create ad
 - adds recipes for crushing any radrock blocks into a Uranium Shard (20% chance)
 - adds Acid filling recipes for converting any non-waxed vanilla copper block into it's oxidized variant
 - adds Sandpaper polishing recipes for converting rusty scrap metal blocks into their unrusted variants
+- disables Nuclear Bomb crafting recipe, now has to be made via mechanical crafting
+- disables Polymer Plate crafting recipe, now has to be made via sequenced assembly by deploying a Radon Bottle, Toxic Paste and Sulfur Dust on an Iron sheet, then processing it in a press
+- adds sequenced assembly recipe for making Charred Remnants by deploying an Iron Sheet and 2 Uranium on a Cinder Block, then splashing it with Acid
 
 ### Abyssal Chasm
 - adds compacting recipe for creating Abyssmarine from Muck, Prismarine and 100mB of Lava
@@ -45,6 +50,7 @@ Cave-specific additions between Create and Alex's Caves, not including Create ad
 - added haunting recipe for converting Ink Bombs to Glow Bombs
 - Glowstone Dust filling recipe now uses Glowing instead of Night Vision
 - adds mixing recipe for creating Marine Snow (2 Bone Meal + Guano + Prismarine Shard = 2 Marine Snow)
+- adds sequenced assembly recipe for making Depth Charges by processing Scrap Metal in a press, deploying TNT, Redstone Dust and Scrap Metal, then processing it in a press again
 
 ### Forlorn Hollows
 - adds recipe for washing Guano Blocks into something more useful: Thornwood Branch (33%), Moth Dust (25%), Corrodent Teeth (20%), Dark Tatters (10%)
@@ -54,6 +60,8 @@ Cave-specific additions between Create and Alex's Caves, not including Create ad
 - adds recipe for cooking Vesper Stew (FD compat)
 - adds filling recipe for converting Golden Apples into Darkened Apples with Blindness Potion (Garnished compat)
 - Thornwood Branches can now be used to make Pulp
+- adds recipe for crushing Forsaken Idols into Occult Gems and Thornwood Branches (3 * 80%)
+- adds sequenced assembly recipe for making Occult Gems by deploying 3 Redstone Dust and Pure Darkness on an Emerald
 
 ### Candy Cavity
 - Bars of Chocolate, Sweet Rolls, Chocolate Glazed Berries and Honeyed Apples now appear in Candy Cavity chest loot
